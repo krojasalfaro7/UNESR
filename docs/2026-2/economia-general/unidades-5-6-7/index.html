@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unidades V, VI y VII · Economía General · UNESR 2026-2</title>
+<meta name="description" content="Resumen teórico y práctico de Economía General: la demanda, la oferta y los mercados. Definiciones, fórmulas, gráficos, ejercicios resueltos y propuestos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%231f5fa8%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27sans-serif%27 font-weight=%27700%27%3EU%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#1f5fa8">
+<link rel="stylesheet" href="../../../assets/style.css?v=20261203203746">
+<style>
+  /* Estilos propios de esta guía (gráficos y fórmulas). */
+  .graf { display: block; width: 100%; max-width: 440px; height: auto; margin: 6px auto 4px; }
+  .graf .eje { stroke: var(--muted); stroke-width: 1.3; fill: none; }
+  .graf .d { stroke: var(--a); stroke-width: 2.6; fill: none; }
+  .graf .s { stroke: var(--b); stroke-width: 2.6; fill: none; }
+  .graf .d2 { stroke: var(--a); stroke-width: 2.2; fill: none; stroke-dasharray: 7 4; }
+  .graf .s2 { stroke: var(--b); stroke-width: 2.2; fill: none; stroke-dasharray: 7 4; }
+  .graf .g { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; fill: none; }
+  .graf .k { stroke: var(--text); stroke-width: 1.8; fill: none; }
+  .graf .flecha { stroke: var(--text); stroke-width: 1.6; fill: none; marker-end: url(#pt); }
+  .graf .pto { fill: var(--text); }
+  .graf .pa { fill: var(--a); } .graf .pb { fill: var(--b); }
+  .graf .za { fill: var(--a); opacity: .18; } .graf .zb { fill: var(--b); opacity: .2; } .graf .zg { fill: var(--muted); opacity: .3; }
+  .graf text { fill: var(--text); font: 11px system-ui, sans-serif; }
+  .graf text.ca { fill: var(--a); font-weight: 700; } .graf text.cb { fill: var(--b); font-weight: 700; }
+  .graf text.m { fill: var(--muted); font-size: 10px; }
+  figure.fig { margin: 10px 0 14px; }
+  figure.fig figcaption { font-size: .8rem; color: var(--muted); text-align: center; }
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 12px; }
+  .figs > * { min-width: 0; }
+  .formula { font: .92rem/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--bg); border: 1px solid var(--line);
+    border-left: 4px solid var(--accent); border-radius: 8px; padding: 8px 12px; margin: 8px 0 12px; overflow-x: auto; white-space: pre; }
+  .sol { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 6px 0 12px 18px; }
+  .sol ol, .sol ul { margin: 4px 0; }
+  .res { font-weight: 700; color: var(--accent); }
+  .guia table.t { border-collapse: collapse; margin: 6px 0 12px; }
+  .guia table.t th, .guia table.t td { text-align: center; padding: 5px 10px; }
+  .ejer h3 { margin-top: 22px; }
+  .unidad.c span { background: #2f8a4c; }
+  @media print { .graf { max-width: 360px; } .sol { break-inside: avoid; } }
+</style>
+</head>
+<body data-root="../../" data-materia="economia-general" data-pagina="guia">
+<nav class="top" id="nav"></nav>
+<main class="guia">
+  <div class="crumb"><a href="../../">Home</a> / <a href="../">Economía General</a> / Unidades V, VI y VII</div>
+  <h1>La demanda, la oferta y los mercados</h1>
+  <p class="sub">Economía General · Unidades V, VI y VII · III Evaluación: taller en grupo (25%) · jueves 03/12/2026 · resumen teórico y práctico</p>
+
+  <section class="kpis">
+    <div class="kpi"><b id="faltan">—</b><span>para el taller (jueves 3 dic)</span></div>
+    <div class="kpi"><b>25%</b><span>de la nota final</span></div>
+    <div class="kpi"><b>3</b><span>unidades: V demanda · VI oferta · VII mercados</span></div>
+    <div class="kpi"><b>22</b><span>ejercicios: 10 resueltos y 12 propuestos</span></div>
+  </section>
+
+  <nav class="toc" aria-label="Contenido">
+    <a href="#mapa">Mapa del tema</a><a href="#u5">V. Demanda</a><a href="#elasticidad">Elasticidades</a><a href="#u6">VI. Oferta</a><a href="#costos">Costos</a>
+    <a href="#u7">VII. Mercados</a><a href="#cambios">Cambios del equilibrio</a><a href="#intervencion">Intervención del Estado</a><a href="#estructuras">Estructuras de mercado</a>
+    <a href="#formulas">Hoja de fórmulas</a><a href="#resueltos">Ejercicios resueltos</a><a href="#propuestos">Ejercicios propuestos</a><a href="#preguntas">Preguntas de repaso</a><a href="#glosario">Glosario</a><a href="#fuentes">Fuentes</a>
+  </nav>
+
+  <p class="note">Resumen de apoyo armado con el temario del contrato de aprendizaje y la bibliografía de la materia (Samuelson y Nordhaus, Case y Fair, Salvatore, Maza Zavala, Pernaut). Si el facilitador usó otra notación en clase (por ejemplo <i>Q<sub>d</sub></i> en vez de <i>D</i>), usen la de él en el taller.</p>
+
+  <!-- ===================== MAPA ===================== -->
+  <section class="card" id="mapa">
+    <h2>Mapa del tema: cómo se conectan las tres unidades</h2>
+    <ol>
+      <li><b>Unidad V · La demanda:</b> lo que los <b>compradores</b> quieren y pueden comprar a cada precio. Cuanto más caro, menos compran.</li>
+      <li><b>Unidad VI · La oferta:</b> lo que los <b>vendedores</b> quieren y pueden vender a cada precio. Cuanto más caro, más quieren vender.</li>
+      <li><b>Unidad VII · Los mercados:</b> el lugar (físico o no) donde se encuentran los dos. Donde la cantidad demandada es igual a la ofrecida está el <b>equilibrio</b>: el precio y la cantidad que "limpian" el mercado. Después vemos qué lo mueve, qué pasa cuando el Estado fija precios o cobra impuestos, y los tipos de mercado según cuántos vendedores hay.</li>
+    </ol>
+    <p class="frase">Idea central: <i>"El precio es la señal que coordina a millones de compradores y vendedores. Si sobra mercancía, el precio baja; si falta, sube; y se detiene donde lo que se quiere comprar es igual a lo que se quiere vender."</i></p>
+    <p>Todo el tema se analiza <b>ceteris paribus</b> ("lo demás constante"): se cambia una sola variable a la vez (por ejemplo el precio) y se supone que las demás (ingreso, gustos, costos…) no cambian. Es lo que permite dibujar una curva.</p>
+  </section>
+
+  <!-- =====================================================================
+       UNIDAD V
+       ===================================================================== -->
+  <h2 class="unidad" id="u5"><span>Unidad V</span> La demanda</h2>
+
+  <section class="card">
+    <h2>1. Concepto de demanda</h2>
+    <p>La <b>demanda</b> es la cantidad de un bien o servicio que los consumidores <b>desean y pueden</b> comprar a los distintos precios posibles, en un período de tiempo dado, ceteris paribus. Tiene tres condiciones: <b>deseo</b> (necesidad), <b>capacidad de pago</b> (poder de compra) y <b>disposición</b> a pagar ese precio. Querer un carro sin tener con qué pagarlo no es demanda: es un deseo.</p>
+    <div class="cols">
+      <div class="caja"><b>Demanda</b><small>toda la relación precio–cantidad</small><p>Es la tabla o la curva completa. "La demanda de harina aumentó" quiere decir que <b>toda la curva</b> se movió.</p></div>
+      <div class="caja"><b>Cantidad demandada (Q<sub>d</sub>)</b><small>un punto de la curva</small><p>Lo que se compra a <b>un precio concreto</b>. "A Bs. 20 se demandan 60 kg" es una cantidad demandada.</p></div>
+    </div>
+    <h3>Tipos de demanda</h3>
+    <ul>
+      <li><b>Individual:</b> la de un consumidor.</li>
+      <li><b>De mercado:</b> la suma de las demandas individuales (se suman las <b>cantidades</b> a cada precio: suma horizontal).</li>
+      <li><b>Final</b> (bienes de consumo) y <b>derivada</b> (la de factores, como el trabajo o el acero, que depende de la demanda del producto final).</li>
+      <li><b>Efectiva</b> (con poder de compra) frente a <b>potencial</b> (necesidad sin dinero).</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>2. Ley de la demanda</h2>
+    <p><b>Enunciado:</b> ceteris paribus, cuando el precio de un bien <b>sube</b>, la cantidad demandada <b>baja</b>, y cuando el precio baja, la cantidad demandada sube. Precio y cantidad demandada tienen una relación <b>inversa</b>; por eso la curva tiene <b>pendiente negativa</b>.</p>
+    <h3>¿Por qué se cumple?</h3>
+    <ul>
+      <li><b>Efecto sustitución:</b> si el pollo sube, la gente lo cambia por otros bienes relativamente más baratos (carne, huevos, granos).</li>
+      <li><b>Efecto ingreso (renta):</b> si el precio sube, con el mismo sueldo alcanza para menos; el poder adquisitivo real cae y se compra menos.</li>
+      <li><b>Utilidad marginal decreciente:</b> cada unidad adicional satisface menos que la anterior, por lo que solo se compran más unidades si son más baratas.</li>
+      <li><b>Nuevos compradores:</b> al bajar el precio entran consumidores que antes no podían pagarlo.</li>
+    </ul>
+    <h3>Excepciones</h3>
+    <ul>
+      <li><b>Bienes Giffen:</b> bienes muy básicos de familias pobres (el caso clásico es la papa en Irlanda, siglo XIX): al subir su precio la familia ya no puede pagar lo "mejor" y compra todavía más del bien básico.</li>
+      <li><b>Bienes de Veblen u ostentosos:</b> joyas, relojes de lujo; se compran más <b>porque</b> son caros (dan estatus).</li>
+      <li><b>Expectativas:</b> si sube el precio y se cree que seguirá subiendo, la gente compra más ahora (muy común con inflación alta, como en Venezuela).</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>3. Tabla, función y curva de demanda</h2>
+    <p>La demanda se representa de tres formas equivalentes. Usamos el mismo ejemplo en toda la guía: la demanda de un producto (por ejemplo, kilos de queso a la semana en un mercado).</p>
+    <div class="formula">Función de demanda lineal:   Qd = a − b·P
+Ejemplo de la guía:          Qd = 100 − 2P
+  a = 100 → lo que se compraría si fuera gratis (P = 0)
+  b = 2   → por cada Bs. 1 que sube el precio, se compran 2 unidades menos
+Precio máximo (Qd = 0):      P = a / b = 100 / 2 = 50</div>
+    <div class="figs">
+      <div class="scroll"><table class="t">
+        <thead><tr><th>Punto</th><th>Precio (Bs.)</th><th>Q<sub>d</sub></th></tr></thead>
+        <tbody>
+          <tr><td>A</td><td>50</td><td>0</td></tr><tr><td>B</td><td>40</td><td>20</td></tr><tr><td>C</td><td>30</td><td>40</td></tr>
+          <tr><td>D</td><td>20</td><td>60</td></tr><tr><td>E</td><td>10</td><td>80</td></tr><tr><td>F</td><td>0</td><td>100</td></tr>
+        </tbody></table></div>
+      <figure class="fig">
+        <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="Curva de demanda con pendiente negativa, desde precio 50 y cantidad 0 hasta precio 0 y cantidad 100">
+          <path class="eje" d="M40 20 V210 H300"/>
+          <text x="8" y="26">P</text><text x="290" y="228">Q</text>
+          <path class="d" d="M40 30 L280 210"/>
+          <circle class="pa" cx="40" cy="30" r="3.5"/><circle class="pa" cx="88" cy="66" r="3.5"/><circle class="pa" cx="136" cy="102" r="3.5"/>
+          <circle class="pa" cx="184" cy="138" r="3.5"/><circle class="pa" cx="232" cy="174" r="3.5"/><circle class="pa" cx="280" cy="210" r="3.5"/>
+          <text x="46" y="28">A</text><text x="94" y="62">B</text><text x="142" y="98">C</text><text x="190" y="134">D</text><text x="238" y="170">E</text><text x="284" y="204">F</text>
+          <path class="g" d="M40 138 H184 V210"/>
+          <text x="14" y="34">50</text><text x="14" y="142">20</text><text x="176" y="224">60</text><text x="270" y="224">100</text>
+          <text class="ca" x="250" y="160">D</text>
+        </svg>
+        <figcaption>Curva de demanda: pendiente negativa (ley de la demanda).</figcaption>
+      </figure>
+    </div>
+    <p class="nemo">En economía el <b>precio va en el eje vertical</b> y la <b>cantidad en el horizontal</b> (convención de Marshall), aunque el precio sea la variable "independiente". No lo inviertan en el taller.</p>
+    <p>Pendiente de la curva dibujada (P en función de Q): despejando, <b>P = 50 − 0,5·Q</b>. Esa forma ("inversa") es la que se usa en monopolio.</p>
+  </section>
+
+  <section class="card">
+    <h2>4. Determinantes de la demanda</h2>
+    <p>La cantidad demandada depende de muchas cosas: <b>Q<sub>d</sub> = f(P, Y, P<sub>r</sub>, G, E, N)</b>. El precio del propio bien mueve <b>a lo largo</b> de la curva; todos los demás la <b>desplazan</b>.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Determinante</th><th>Si aumenta…</th><th>Ejemplo</th></tr></thead>
+      <tbody>
+        <tr><td><b>Precio del bien (P)</b></td><td>Baja Q<sub>d</sub>: <b>movimiento</b> a lo largo de la curva</td><td>Sube el queso, se compra menos queso.</td></tr>
+        <tr><td><b>Ingreso del consumidor (Y)</b></td><td><b>Bien normal:</b> la demanda aumenta (→)<br><b>Bien inferior:</b> la demanda disminuye (←)</td><td>Con más sueldo se compra más carne (normal) y menos mortadela o pasta barata (inferior).</td></tr>
+        <tr><td><b>Precio de bienes relacionados (P<sub>r</sub>)</b></td><td><b>Sustitutos:</b> la demanda del bien aumenta<br><b>Complementarios:</b> la demanda del bien disminuye</td><td>Sube el café → aumenta la demanda de té (sustitutos). Sube la gasolina → baja la demanda de carros (complementarios).</td></tr>
+        <tr><td><b>Gustos y preferencias (G)</b></td><td>Si el bien se pone de moda, la demanda aumenta</td><td>Publicidad, moda, salud (más demanda de productos "light").</td></tr>
+        <tr><td><b>Expectativas (E)</b></td><td>Si se espera que el precio suba o el ingreso aumente, la demanda actual aumenta</td><td>Compras nerviosas antes de un anuncio de aumento.</td></tr>
+        <tr><td><b>Número de compradores / población (N)</b></td><td>La demanda de mercado aumenta</td><td>Más habitantes en Los Teques → más demanda de transporte.</td></tr>
+        <tr><td><b>Otros</b></td><td>Crédito, clima, temporada, política</td><td>En diciembre aumenta la demanda de harina para hallacas.</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="card">
+    <h2>5. Movimiento a lo largo de la curva vs. desplazamiento de la curva</h2>
+    <p>Es la confusión más común en exámenes y talleres. La regla es simple:</p>
+    <div class="cols">
+      <div class="caja"><b>Movimiento a lo largo de la curva</b><small>cambio en la cantidad demandada</small><p>Lo causa <b>solo el precio del propio bien</b>. Se pasa de un punto a otro de la misma curva (de D a C en la figura).</p></div>
+      <div class="caja"><b>Desplazamiento de la curva</b><small>cambio en la demanda</small><p>Lo causa <b>cualquier otro determinante</b> (ingreso, gustos, precios de otros bienes…). Toda la curva se mueve: a la <b>derecha</b> = aumento de la demanda; a la <b>izquierda</b> = disminución.</p></div>
+    </div>
+    <div class="figs">
+      <figure class="fig">
+        <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="Movimiento a lo largo de la curva de demanda del punto D al punto C cuando sube el precio">
+          <defs><marker id="pt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+          <path class="eje" d="M40 20 V210 H300"/><text x="8" y="26">P</text><text x="290" y="228">Q</text>
+          <path class="d" d="M40 30 L280 210"/>
+          <circle class="pto" cx="184" cy="138" r="3.5"/><circle class="pto" cx="136" cy="102" r="3.5"/>
+          <path class="g" d="M40 138 H184 V210 M40 102 H136 V210"/>
+          <path class="flecha" d="M176 130 L146 108" style="color:var(--text)"/>
+          <text x="190" y="134">D</text><text x="142" y="96">C</text>
+          <text x="14" y="106">30</text><text x="14" y="142">20</text><text x="128" y="224">40</text><text x="176" y="224">60</text>
+          <text class="ca" x="250" y="160">D</text>
+        </svg>
+        <figcaption>Sube el precio de 20 a 30: la cantidad demandada baja de 60 a 40.</figcaption>
+      </figure>
+      <figure class="fig">
+        <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="Desplazamiento de la curva de demanda hacia la derecha, de D a D prima">
+          <path class="eje" d="M40 20 V210 H300"/><text x="8" y="26">P</text><text x="290" y="228">Q</text>
+          <path class="d" d="M40 30 L280 210"/>
+          <path class="d2" d="M112 30 L280 156"/>
+          <path class="flecha" d="M150 120 L196 120" style="color:var(--text)"/>
+          <text class="ca" x="250" y="196">D</text><text class="ca" x="262" y="140">D'</text>
+          <text class="m" x="120" y="44">aumento de la demanda</text>
+        </svg>
+        <figcaption>Aumenta el ingreso (bien normal): toda la curva se desplaza a la derecha.</figcaption>
+      </figure>
+    </div>
+    <p class="nemo">Truco: si la causa es el <b>precio del mismo bien</b>, "se camina por la curva". Si es <b>cualquier otra cosa</b>, "se mueve la curva".</p>
+  </section>
+
+  <section class="card">
+    <h2>6. Demanda individual y demanda de mercado</h2>
+    <p>La demanda de mercado se obtiene <b>sumando horizontalmente</b> las demandas individuales: a cada precio se suman las cantidades que compra cada consumidor.</p>
+    <div class="scroll"><table class="t">
+      <thead><tr><th>Precio</th><th>Ana</th><th>Beto</th><th>Carla</th><th>Mercado</th></tr></thead>
+      <tbody>
+        <tr><td>5</td><td>1</td><td>0</td><td>2</td><td><b>3</b></td></tr>
+        <tr><td>4</td><td>2</td><td>1</td><td>3</td><td><b>6</b></td></tr>
+        <tr><td>3</td><td>3</td><td>2</td><td>5</td><td><b>10</b></td></tr>
+        <tr><td>2</td><td>4</td><td>4</td><td>6</td><td><b>14</b></td></tr>
+        <tr><td>1</td><td>6</td><td>5</td><td>8</td><td><b>19</b></td></tr>
+      </tbody></table></div>
+    <p>Con funciones: si q<sub>A</sub> = 20 − P y q<sub>B</sub> = 30 − 2P, la demanda de mercado es Q = 50 − 3P (mientras ambos compren, es decir, para P ≤ 15). Ver el ejercicio resuelto 4.</p>
+  </section>
+
+  <section class="card">
+    <h2>7. Utilidad y excedente del consumidor</h2>
+    <ul>
+      <li><b>Utilidad total (UT):</b> satisfacción total que da consumir cierta cantidad.</li>
+      <li><b>Utilidad marginal (UMg):</b> satisfacción adicional de la última unidad: UMg = ΔUT / ΔQ. Es <b>decreciente</b> (el primer vaso de agua con sed vale mucho; el quinto, poco). Es la base de la pendiente negativa de la demanda.</li>
+      <li><b>Paradoja del agua y el diamante</b> (Smith): el agua es más útil (UT alta) pero barata porque abunda (UMg baja); el diamante es escaso (UMg alta).</li>
+      <li><b>Equilibrio del consumidor:</b> reparte su ingreso de modo que UMg<sub>x</sub>/P<sub>x</sub> = UMg<sub>y</sub>/P<sub>y</sub> (el último bolívar gastado en cada bien rinde lo mismo).</li>
+      <li><b>Excedente del consumidor (EC):</b> diferencia entre lo que el consumidor <b>estaba dispuesto a pagar</b> y lo que <b>paga</b>. Gráficamente es el triángulo entre la curva de demanda y el precio (ver la figura del equilibrio en la Unidad VII).</li>
+    </ul>
+    <div class="formula">EC = ½ · Q* · (Pmáx − P*)       Pmáx = precio donde Qd = 0</div>
+  </section>
+
+  <section class="card" id="elasticidad">
+    <h2>8. Elasticidades de la demanda</h2>
+    <p>La <b>elasticidad</b> mide <b>cuánto reacciona</b> la cantidad demandada (en %) ante un cambio de 1% en alguno de sus determinantes. No depende de las unidades (kg, litros, bolívares, dólares), por eso permite comparar bienes.</p>
+
+    <h3>8.1 Elasticidad precio de la demanda (E<sub>p</sub>)</h3>
+    <div class="formula">Ep = (% cambio en Qd) / (% cambio en P)
+
+Método simple (porcentaje sobre el valor inicial):
+  Ep = (ΔQ / Q₀) / (ΔP / P₀)
+
+Método del punto medio o elasticidad arco (recomendado, da lo mismo si el precio sube o baja):
+  Ep = [ (Q₁ − Q₀) / ((Q₁ + Q₀)/2) ] / [ (P₁ − P₀) / ((P₁ + P₀)/2) ]
+
+Elasticidad en un punto de una demanda lineal Qd = a − bP:
+  Ep = (dQ/dP) · (P / Q) = −b · P / Q</div>
+    <p>Por la ley de la demanda el resultado sale <b>negativo</b>; para clasificar se usa el <b>valor absoluto</b> |E<sub>p</sub>|.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Valor de |E<sub>p</sub>|</th><th>Tipo</th><th>Qué significa</th><th>Ejemplos</th></tr></thead>
+      <tbody>
+        <tr><td>&gt; 1</td><td><b>Elástica</b></td><td>La cantidad cambia en mayor % que el precio</td><td>Bienes de lujo, con muchos sustitutos (una marca de refresco, viajes, ropa de marca)</td></tr>
+        <tr><td>= 1</td><td><b>Unitaria</b></td><td>Cambian en el mismo %</td><td>Punto medio de una demanda lineal</td></tr>
+        <tr><td>&lt; 1</td><td><b>Inelástica</b></td><td>La cantidad cambia en menor % que el precio</td><td>Bienes necesarios y sin sustitutos (sal, medicinas, gasolina, harina de maíz)</td></tr>
+        <tr><td>= 0</td><td><b>Perfectamente inelástica</b></td><td>La cantidad no cambia (curva vertical)</td><td>Insulina para un diabético</td></tr>
+        <tr><td>= ∞</td><td><b>Perfectamente elástica</b></td><td>A un precio se compra todo; si sube un poco, nada (curva horizontal)</td><td>Productor de trigo en competencia perfecta</td></tr>
+      </tbody></table></div>
+    <div class="figs">
+      <figure class="fig">
+        <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="La elasticidad cambia a lo largo de una demanda lineal: elástica arriba, unitaria en el punto medio, inelástica abajo">
+          <path class="eje" d="M40 20 V210 H300"/><text x="8" y="26">P</text><text x="290" y="228">Q</text>
+          <path class="d" d="M40 30 L280 210"/>
+          <circle class="pto" cx="160" cy="120" r="4"/>
+          <path class="g" d="M40 120 H160 V210"/>
+          <text x="168" y="116">|E| = 1 (P = 25, Q = 50)</text>
+          <text x="80" y="52">|E| &gt; 1 elástica</text>
+          <text x="204" y="186">|E| &lt; 1 inelástica</text>
+          <text class="ca" x="262" y="208">D</text>
+        </svg>
+        <figcaption>En una demanda lineal la elasticidad no es constante: arriba es elástica, abajo inelástica.</figcaption>
+      </figure>
+      <figure class="fig">
+        <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="Casos extremos: demanda perfectamente inelástica vertical y perfectamente elástica horizontal">
+          <path class="eje" d="M40 20 V210 H300"/><text x="8" y="26">P</text><text x="290" y="228">Q</text>
+          <path class="d" d="M110 30 V210"/><text class="ca" x="116" y="44">|E| = 0</text>
+          <path class="d2" d="M40 100 H290"/><text class="ca" x="200" y="92">|E| = ∞</text>
+        </svg>
+        <figcaption>Vertical: perfectamente inelástica. Horizontal: perfectamente elástica.</figcaption>
+      </figure>
+    </div>
+    <h3>¿De qué depende la elasticidad precio?</h3>
+    <ul>
+      <li><b>Sustitutos disponibles:</b> más sustitutos → más elástica.</li>
+      <li><b>Necesidad o lujo:</b> los bienes necesarios son inelásticos; los de lujo, elásticos.</li>
+      <li><b>Peso en el presupuesto:</b> si el bien pesa mucho en el gasto (alquiler), la gente reacciona más.</li>
+      <li><b>Tiempo:</b> a largo plazo la demanda es más elástica (hay tiempo para buscar sustitutos).</li>
+      <li><b>Definición del mercado:</b> "alimentos" es inelástico; "queso blanco de la marca X" es muy elástico.</li>
+    </ul>
+    <h3>Elasticidad e ingreso total (gasto) — la aplicación práctica más importante</h3>
+    <div class="formula">Ingreso total (IT) = P · Q   (lo que reciben los vendedores = lo que gastan los compradores)</div>
+    <div class="scroll"><table>
+      <thead><tr><th>Demanda</th><th>Si el precio sube</th><th>Si el precio baja</th><th>Conviene…</th></tr></thead>
+      <tbody>
+        <tr><td><b>Elástica</b> (|E| &gt; 1)</td><td>IT <b>baja</b></td><td>IT <b>sube</b></td><td>Bajar el precio (ofertas, descuentos)</td></tr>
+        <tr><td><b>Unitaria</b> (|E| = 1)</td><td>IT no cambia</td><td>IT no cambia</td><td>Es el punto de IT máximo</td></tr>
+        <tr><td><b>Inelástica</b> (|E| &lt; 1)</td><td>IT <b>sube</b></td><td>IT <b>baja</b></td><td>Subir el precio (por eso el Estado grava cigarrillos, licores, gasolina)</td></tr>
+      </tbody></table></div>
+
+    <h3>8.2 Elasticidad ingreso (renta) de la demanda (E<sub>Y</sub>)</h3>
+    <div class="formula">EY = (% cambio en Qd) / (% cambio en el ingreso Y)</div>
+    <ul>
+      <li><b>E<sub>Y</sub> &gt; 1:</b> bien normal <b>de lujo</b> (superior): viajes, carros, restaurantes.</li>
+      <li><b>0 &lt; E<sub>Y</sub> &lt; 1:</b> bien normal <b>necesario</b>: alimentos básicos, servicios.</li>
+      <li><b>E<sub>Y</sub> &lt; 0:</b> bien <b>inferior</b>: al subir el ingreso se compra menos (transporte en "por puesto" vs. carro propio, marcas genéricas).</li>
+    </ul>
+    <p><b>Ley de Engel:</b> a medida que el ingreso de una familia sube, el <b>porcentaje</b> que gasta en alimentos disminuye (aunque el gasto absoluto suba).</p>
+
+    <h3>8.3 Elasticidad cruzada (E<sub>xy</sub>)</h3>
+    <div class="formula">Exy = (% cambio en Qd del bien X) / (% cambio en el precio del bien Y)</div>
+    <ul>
+      <li><b>E<sub>xy</sub> &gt; 0:</b> bienes <b>sustitutos</b> (café y té, mantequilla y margarina, Movilnet y Movistar).</li>
+      <li><b>E<sub>xy</sub> &lt; 0:</b> bienes <b>complementarios</b> (carro y gasolina, impresora y tinta, harina y queso para arepas).</li>
+      <li><b>E<sub>xy</sub> = 0:</b> bienes <b>independientes</b> (lápices y cauchos).</li>
+    </ul>
+  </section>
+
+  <!-- =====================================================================
+       UNIDAD VI
+       ===================================================================== -->
+  <h2 class="unidad b" id="u6"><span>Unidad VI</span> La oferta</h2>
+
+  <section class="card">
+    <h2>1. Concepto de oferta</h2>
+    <p>La <b>oferta</b> es la cantidad de un bien o servicio que los productores <b>desean y pueden</b> vender a los distintos precios posibles, en un período dado, ceteris paribus. Igual que con la demanda, se distingue <b>oferta</b> (toda la curva) de <b>cantidad ofrecida</b> (Q<sub>s</sub>, un punto de la curva).</p>
+    <p>La oferta nace de la <b>producción</b> (Unidad II): para ofrecer, la empresa combina factores (tierra, trabajo, capital, capacidad empresarial) y tiene <b>costos</b>. Por eso la oferta depende, sobre todo, de los costos y del precio que se puede cobrar.</p>
+  </section>
+
+  <section class="card">
+    <h2>2. Ley de la oferta</h2>
+    <p><b>Enunciado:</b> ceteris paribus, cuando el precio de un bien <b>sube</b>, la cantidad ofrecida <b>sube</b>, y cuando baja, la cantidad ofrecida baja. Relación <b>directa</b>: la curva tiene <b>pendiente positiva</b>.</p>
+    <h3>¿Por qué?</h3>
+    <ul>
+      <li><b>Mayor rentabilidad:</b> un precio más alto deja más ganancia por unidad; conviene producir más.</li>
+      <li><b>Costos marginales crecientes:</b> producir unidades adicionales cuesta cada vez más (horas extra, máquinas al límite, insumos más caros); solo se producen si el precio las cubre.</li>
+      <li><b>Entrada de nuevos productores:</b> con precios altos, empresas que antes no podían competir entran al mercado.</li>
+    </ul>
+    <h3>Excepciones</h3>
+    <ul>
+      <li><b>Bienes de oferta fija:</b> terrenos en una ubicación, cuadros de un pintor fallecido, entradas a un estadio (curva vertical).</li>
+      <li><b>Oferta de trabajo "que se dobla hacia atrás":</b> con salarios muy altos, algunas personas prefieren trabajar menos horas y tener más tiempo libre.</li>
+      <li><b>Productos perecederos:</b> el agricultor vende la cosecha a cualquier precio antes de que se dañe.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>3. Tabla, función y curva de oferta</h2>
+    <div class="formula">Función de oferta lineal:   Qs = c + d·P     (d &gt; 0)
+Ejemplo de la guía:         Qs = −20 + 4P
+  d = 4   → por cada Bs. 1 que sube el precio, se ofrecen 4 unidades más
+Precio mínimo (Qs = 0):     P = 20 / 4 = 5  → por debajo de Bs. 5 nadie quiere vender</div>
+    <div class="figs">
+      <div class="scroll"><table class="t">
+        <thead><tr><th>Punto</th><th>Precio (Bs.)</th><th>Q<sub>s</sub></th></tr></thead>
+        <tbody>
+          <tr><td>G</td><td>5</td><td>0</td></tr><tr><td>H</td><td>10</td><td>20</td></tr><tr><td>I</td><td>15</td><td>40</td></tr>
+          <tr><td>J</td><td>20</td><td>60</td></tr><tr><td>K</td><td>25</td><td>80</td></tr><tr><td>L</td><td>30</td><td>100</td></tr>
+        </tbody></table></div>
+      <figure class="fig">
+        <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="Curva de oferta con pendiente positiva desde precio 5 y cantidad 0 hasta precio 30 y cantidad 100">
+          <path class="eje" d="M40 20 V210 H300"/><text x="8" y="26">P</text><text x="290" y="228">Q</text>
+          <path class="s" d="M40 192 L280 102"/>
+          <circle class="pb" cx="40" cy="192" r="3.5"/><circle class="pb" cx="88" cy="174" r="3.5"/><circle class="pb" cx="136" cy="156" r="3.5"/>
+          <circle class="pb" cx="184" cy="138" r="3.5"/><circle class="pb" cx="232" cy="120" r="3.5"/><circle class="pb" cx="280" cy="102" r="3.5"/>
+          <text x="46" y="206">G</text><text x="92" y="188">H</text><text x="140" y="170">I</text><text x="188" y="152">J</text><text x="236" y="134">K</text><text x="270" y="96">L</text>
+          <text x="20" y="196">5</text><text x="14" y="106">30</text><text x="270" y="224">100</text>
+          <text class="cb" x="290" y="98">S</text>
+        </svg>
+        <figcaption>Curva de oferta: pendiente positiva (ley de la oferta).</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>4. Determinantes de la oferta</h2>
+    <p><b>Q<sub>s</sub> = f(P, C, T, P<sub>r</sub>, E, N, I)</b>. El precio del propio bien produce un <b>movimiento</b> a lo largo de la curva; los demás la <b>desplazan</b>.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Determinante</th><th>Efecto sobre la oferta</th><th>Ejemplo</th></tr></thead>
+      <tbody>
+        <tr><td><b>Precio del bien (P)</b></td><td>Sube P → sube Q<sub>s</sub> (<b>movimiento</b>)</td><td>Sube el café, los productores ofrecen más café.</td></tr>
+        <tr><td><b>Costos de producción / precio de los insumos (C)</b></td><td>Suben los costos → la oferta <b>disminuye</b> (←)</td><td>Sube el gasoil o los salarios → se ofrece menos pan a cada precio.</td></tr>
+        <tr><td><b>Tecnología (T)</b></td><td>Mejora → la oferta <b>aumenta</b> (→)</td><td>Maquinaria nueva, riego, software: más producción con el mismo costo.</td></tr>
+        <tr><td><b>Precios de otros bienes que la empresa podría producir (P<sub>r</sub>)</b></td><td>Si sube el precio de un bien alternativo, la oferta del bien actual disminuye</td><td>Si el maíz paga mejor, el agricultor siembra maíz y ofrece menos caraota.</td></tr>
+        <tr><td><b>Expectativas (E)</b></td><td>Si se espera que el precio suba, hoy se ofrece menos (se acapara)</td><td>Retener mercancía antes de un aumento.</td></tr>
+        <tr><td><b>Número de vendedores (N)</b></td><td>Más vendedores → la oferta de mercado aumenta</td><td>Abren nuevas panaderías en la zona.</td></tr>
+        <tr><td><b>Impuestos y subsidios (I)</b></td><td>Impuesto → la oferta disminuye; subsidio → aumenta</td><td>IVA, impuesto a los licores; subsidio a la producción agrícola.</td></tr>
+        <tr><td><b>Clima y factores naturales</b></td><td>Sequía, plagas → disminuye; buena cosecha → aumenta</td><td>Lluvias que dañan la cosecha de papa en Mérida.</td></tr>
+      </tbody></table></div>
+    <figure class="fig">
+      <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="Desplazamientos de la curva de oferta: a la derecha es aumento, a la izquierda disminución">
+        <path class="eje" d="M40 20 V210 H300"/><text x="8" y="26">P</text><text x="290" y="228">Q</text>
+        <path class="s" d="M60 190 L260 60"/>
+        <path class="s2" d="M120 190 L290 80"/>
+        <path class="s2" d="M40 160 L200 56"/>
+        <text class="cb" x="262" y="56">S</text><text class="cb" x="270" y="104">S₁ (aumento)</text><text class="cb" x="96" y="62">S₂ (disminución)</text>
+      </svg>
+      <figcaption>Mejor tecnología o subsidio: S → S₁. Más costos, impuestos o sequía: S → S₂.</figcaption>
+    </figure>
+    <p class="nemo">Ojo con la palabra "disminución": la curva de oferta que <b>disminuye</b> se ve "más arriba", porque a cada cantidad el productor exige un precio mayor. Pero se dice que se desplaza a la <b>izquierda</b>.</p>
+  </section>
+
+  <section class="card">
+    <h2>5. Elasticidad precio de la oferta (E<sub>s</sub>)</h2>
+    <div class="formula">Es = (% cambio en Qs) / (% cambio en P)      (siempre positiva)
+Punto medio:  Es = [ΔQ / Qm] / [ΔP / Pm]
+En un punto de Qs = c + dP:   Es = d · P / Q</div>
+    <ul>
+      <li><b>E<sub>s</sub> &gt; 1 elástica:</b> la producción se ajusta rápido (ropa, productos industriales).</li>
+      <li><b>E<sub>s</sub> &lt; 1 inelástica:</b> cuesta aumentar la producción (agricultura a corto plazo, petróleo, vivienda).</li>
+      <li><b>E<sub>s</sub> = 0:</b> oferta fija (curva vertical). <b>E<sub>s</sub> = ∞:</b> curva horizontal.</li>
+    </ul>
+    <h3>Factores que la determinan</h3>
+    <ul>
+      <li><b>Tiempo:</b> es el más importante. Muy corto plazo (oferta casi fija) → corto plazo (se usan más horas y turnos) → largo plazo (se construyen plantas, entran empresas: oferta más elástica).</li>
+      <li><b>Capacidad ociosa:</b> si hay máquinas y gente sin usar, se puede producir más rápido.</li>
+      <li><b>Posibilidad de almacenar</b> el producto e <b>inventarios</b>.</li>
+      <li><b>Movilidad de los factores</b> y facilidad para conseguir insumos.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="costos">
+    <h2>6. Costos de producción: lo que está detrás de la oferta</h2>
+    <p>La empresa ofrece una unidad más solo si el precio cubre lo que cuesta producirla (<b>costo marginal</b>). Por eso la curva de oferta de una empresa competitiva es su <b>curva de costo marginal</b> (por encima del costo variable medio mínimo).</p>
+    <div class="formula">CT  = CF + CV            Costo total = costo fijo + costo variable
+CFMe = CF / Q            Costo fijo medio
+CVMe = CV / Q            Costo variable medio
+CMe  = CT / Q            Costo medio (total) = CFMe + CVMe
+CMg  = ΔCT / ΔQ          Costo marginal (= ΔCV / ΔQ, porque el CF no cambia)
+IT   = P · Q             Ingreso total
+Beneficio (π) = IT − CT</div>
+    <div class="cols">
+      <div class="caja"><b>Costos fijos (CF)</b><small>no dependen de cuánto se produce</small><p>Alquiler, seguros, sueldo del gerente, depreciación. Se pagan aunque se produzca cero.</p></div>
+      <div class="caja"><b>Costos variables (CV)</b><small>cambian con la producción</small><p>Materia prima, energía, mano de obra por hora, empaques.</p></div>
+      <div class="caja"><b>Corto y largo plazo</b><small>horizonte de decisión</small><p>Corto plazo: hay al menos un factor fijo (la planta). Largo plazo: todos los factores son variables, no hay costos fijos.</p></div>
+    </div>
+    <h3>Ley de los rendimientos decrecientes</h3>
+    <p>Si se agregan unidades de un factor variable (trabajadores) a un factor fijo (una panadería con un horno), llega un punto en que cada trabajador adicional aporta <b>cada vez menos</b> producción. Por eso, a partir de cierto nivel, el <b>costo marginal sube</b> y la curva de oferta tiene pendiente positiva.</p>
+    <h3>Reglas de decisión de la empresa</h3>
+    <ul>
+      <li><b>Maximizar el beneficio:</b> producir donde <b>IMg = CMg</b> (en competencia perfecta, donde <b>P = CMg</b>).</li>
+      <li><b>Beneficio extraordinario:</b> si P &gt; CMe. <b>Beneficio normal (π = 0):</b> si P = CMe (punto de nivelación).</li>
+      <li><b>Pérdidas pero seguir produciendo (corto plazo):</b> si CVMe ≤ P &lt; CMe: cubre los costos variables y parte de los fijos.</li>
+      <li><b>Punto de cierre:</b> si P &lt; CVMe mínimo, conviene cerrar (producir cero y perder solo el CF).</li>
+    </ul>
+    <p>Ver el ejercicio resuelto 6 con una tabla completa de costos.</p>
+  </section>
+
+  <section class="card">
+    <h2>7. Oferta de mercado y excedente del productor</h2>
+    <ul>
+      <li><b>Oferta de mercado:</b> suma horizontal de las ofertas de todas las empresas (a cada precio se suman las cantidades).</li>
+      <li><b>Excedente del productor (EP):</b> diferencia entre el precio que recibe el vendedor y el precio mínimo al que estaba dispuesto a vender. Es el área entre el precio y la curva de oferta.</li>
+    </ul>
+    <div class="formula">EP = ½ · Q* · (P* − Pmín)      Pmín = precio donde Qs = 0 (si la oferta es lineal)</div>
+  </section>
+
+  <!-- =====================================================================
+       UNIDAD VII
+       ===================================================================== -->
+  <h2 class="unidad c" id="u7"><span>Unidad VII</span> Los mercados</h2>
+
+  <section class="card">
+    <h2>1. Concepto y elementos del mercado</h2>
+    <p>El <b>mercado</b> es el mecanismo (lugar físico, virtual o simple acuerdo) en el que <b>compradores y vendedores</b> se ponen en contacto para intercambiar bienes, servicios o factores, y donde se forma el <b>precio</b>. Ejemplos: el mercado municipal de Los Teques, Mercado Libre, la Bolsa de Valores de Caracas, el mercado cambiario, el mercado de trabajo.</p>
+    <h3>Elementos</h3>
+    <ul>
+      <li><b>Demandantes</b> (compradores), <b>oferentes</b> (vendedores), el <b>bien o servicio</b>, el <b>precio</b> y las <b>reglas</b> (leyes, instituciones).</li>
+    </ul>
+    <h3>Clasificaciones del mercado</h3>
+    <div class="scroll"><table>
+      <thead><tr><th>Criterio</th><th>Tipos</th></tr></thead>
+      <tbody>
+        <tr><td>Por lo que se intercambia</td><td>De bienes y servicios (productos) · de factores (trabajo, tierra, capital) · financiero y de dinero · de divisas</td></tr>
+        <tr><td>Por su alcance geográfico</td><td>Local · regional · nacional · internacional (mundial)</td></tr>
+        <tr><td>Por el volumen</td><td>Mayorista · minorista (al detal)</td></tr>
+        <tr><td>Por la competencia</td><td>Competencia perfecta · competencia imperfecta (monopolio, oligopolio, competencia monopolística, monopsonio, oligopsonio)</td></tr>
+        <tr><td>Por la legalidad</td><td>Formal · informal · negro (paralelo)</td></tr>
+      </tbody></table></div>
+    <h3>Funciones del sistema de precios</h3>
+    <ul>
+      <li><b>Informar:</b> el precio indica qué es escaso y qué abunda.</li>
+      <li><b>Incentivar:</b> precios altos animan a producir más y a consumir menos.</li>
+      <li><b>Racionar y distribuir:</b> responde a las tres preguntas económicas: <b>qué</b>, <b>cómo</b> y <b>para quién</b> producir (Unidad I).</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>2. El equilibrio del mercado</h2>
+    <p>El <b>equilibrio</b> es la situación en la que la <b>cantidad demandada es igual a la cantidad ofrecida</b>. Al precio de equilibrio (P*) todos los que quieren comprar a ese precio pueden hacerlo y todos los que quieren vender también. No hay presión para que el precio cambie.</p>
+    <div class="formula">Condición de equilibrio:   Qd = Qs
+
+Con nuestras funciones:    100 − 2P = −20 + 4P
+                           120 = 6P
+                           P* = 20      Q* = 100 − 2(20) = 60   (comprobación: −20 + 4(20) = 60 ✓)
+
+Fórmula general (Qd = a − bP, Qs = c + dP):   P* = (a − c) / (b + d)</div>
+    <div class="figs">
+      <figure class="fig">
+        <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="Equilibrio del mercado en el cruce de oferta y demanda: precio 20 y cantidad 60, con el excedente del consumidor y del productor sombreados">
+          <path class="za" d="M40 30 L40 138 L184 138 Z"/>
+          <path class="zb" d="M40 138 L184 138 L40 192 Z"/>
+          <path class="eje" d="M40 20 V210 H300"/><text x="8" y="26">P</text><text x="290" y="228">Q</text>
+          <path class="d" d="M40 30 L280 210"/><path class="s" d="M40 192 L280 102"/>
+          <path class="g" d="M40 138 H184 V210"/>
+          <circle class="pto" cx="184" cy="138" r="4.5"/><text x="192" y="132">E (equilibrio)</text>
+          <text x="14" y="34">50</text><text x="14" y="142">20</text><text x="20" y="196">5</text><text x="176" y="224">60</text>
+          <text x="60" y="110">EC = 900</text><text x="56" y="160">EP = 450</text>
+          <text class="ca" x="262" y="208">D</text><text class="cb" x="284" y="98">S</text>
+        </svg>
+        <figcaption>Equilibrio E: P* = 20, Q* = 60. Excedente del consumidor (azul) y del productor (naranja).</figcaption>
+      </figure>
+      <div>
+        <div class="scroll"><table class="t">
+          <thead><tr><th>P</th><th>Q<sub>d</sub></th><th>Q<sub>s</sub></th><th>Situación</th><th>Presión</th></tr></thead>
+          <tbody>
+            <tr><td>30</td><td>40</td><td>100</td><td>Excedente de 60</td><td>P ↓</td></tr>
+            <tr><td>25</td><td>50</td><td>80</td><td>Excedente de 30</td><td>P ↓</td></tr>
+            <tr><td><b>20</b></td><td><b>60</b></td><td><b>60</b></td><td><b>Equilibrio</b></td><td>—</td></tr>
+            <tr><td>15</td><td>70</td><td>40</td><td>Escasez de 30</td><td>P ↑</td></tr>
+            <tr><td>10</td><td>80</td><td>20</td><td>Escasez de 60</td><td>P ↑</td></tr>
+          </tbody></table></div>
+        <div class="formula">EC = ½ · 60 · (50 − 20) = 900
+EP = ½ · 60 · (20 − 5)  = 450
+Excedente total = 1.350</div>
+      </div>
+    </div>
+    <h3>¿Cómo se llega al equilibrio?</h3>
+    <ul>
+      <li><b>Exceso de oferta (excedente):</b> si P &gt; P*, Q<sub>s</sub> &gt; Q<sub>d</sub>; se acumula inventario y los vendedores <b>bajan el precio</b> hasta P*.</li>
+      <li><b>Exceso de demanda (escasez):</b> si P &lt; P*, Q<sub>d</sub> &gt; Q<sub>s</sub>; hay colas y compradores que no consiguen, y el precio <b>sube</b> hasta P*.</li>
+    </ul>
+    <p>Este ajuste automático es la "<b>mano invisible</b>" de Adam Smith (Unidad III). Alfred Marshall comparó la oferta y la demanda con las dos hojas de una tijera: el precio lo cortan las dos juntas.</p>
+  </section>
+
+  <section class="card" id="cambios">
+    <h2>3. Cambios en el equilibrio</h2>
+    <p>Método de 3 pasos para cualquier pregunta de "¿qué pasa con el precio y la cantidad si…?":</p>
+    <ol>
+      <li>¿El hecho afecta a la <b>demanda</b>, a la <b>oferta</b> o a ambas?</li>
+      <li>¿La curva se desplaza a la <b>derecha</b> (aumenta) o a la <b>izquierda</b> (disminuye)?</li>
+      <li>Dibujar el nuevo cruce y comparar P* y Q*.</li>
+    </ol>
+    <div class="scroll"><table>
+      <thead><tr><th>Cambio</th><th>Precio de equilibrio</th><th>Cantidad de equilibrio</th><th>Ejemplo</th></tr></thead>
+      <tbody>
+        <tr><td>Aumenta la demanda (D →)</td><td>↑ sube</td><td>↑ sube</td><td>Diciembre: más demanda de pernil.</td></tr>
+        <tr><td>Disminuye la demanda (D ←)</td><td>↓ baja</td><td>↓ baja</td><td>Cae el ingreso y se compra menos ropa.</td></tr>
+        <tr><td>Aumenta la oferta (S →)</td><td>↓ baja</td><td>↑ sube</td><td>Buena cosecha de tomate.</td></tr>
+        <tr><td>Disminuye la oferta (S ←)</td><td>↑ sube</td><td>↓ baja</td><td>Sube el gasoil; plaga en la papa.</td></tr>
+      </tbody></table></div>
+    <div class="figs">
+      <figure class="fig">
+        <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="Aumento de la demanda: el equilibrio pasa de precio 20 y cantidad 60 a precio 25 y cantidad 80">
+          <path class="eje" d="M40 20 V210 H300"/><text x="8" y="26">P</text><text x="290" y="228">Q</text>
+          <path class="d" d="M40 30 L280 210"/><path class="d2" d="M112 30 L280 156"/><path class="s" d="M40 192 L280 102"/>
+          <path class="g" d="M40 138 H184 V210 M40 120 H232 V210"/>
+          <circle class="pto" cx="184" cy="138" r="4"/><circle class="pto" cx="232" cy="120" r="4"/>
+          <text x="166" y="134">E₀</text><text x="236" y="114">E₁</text>
+          <text x="14" y="124">25</text><text x="14" y="146">20</text><text x="176" y="224">60</text><text x="226" y="224">80</text>
+          <text class="ca" x="250" y="200">D</text><text class="ca" x="270" y="150">D'</text><text class="cb" x="284" y="98">S</text>
+        </svg>
+        <figcaption>D aumenta (Qd = 130 − 2P): P* sube de 20 a 25 y Q* de 60 a 80.</figcaption>
+      </figure>
+      <figure class="fig">
+        <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="Aumento de la oferta: el equilibrio pasa de precio 20 y cantidad 60 a precio 15 y cantidad 70">
+          <path class="eje" d="M40 20 V210 H300"/><text x="8" y="26">P</text><text x="290" y="228">Q</text>
+          <path class="d" d="M40 30 L280 210"/><path class="s" d="M40 192 L280 102"/><path class="s2" d="M64 210 L280 129"/>
+          <path class="g" d="M40 138 H184 V210 M40 156 H208 V210"/>
+          <circle class="pto" cx="184" cy="138" r="4"/><circle class="pto" cx="208" cy="156" r="4"/>
+          <text x="176" y="128">E₀</text><text x="196" y="174">E₁</text>
+          <text x="14" y="142">20</text><text x="14" y="160">15</text><text x="170" y="224">60</text><text x="206" y="224">70</text>
+          <text class="ca" x="252" y="204">D</text><text class="cb" x="284" y="98">S</text><text class="cb" x="284" y="128">S'</text>
+        </svg>
+        <figcaption>S aumenta (Qs = 10 + 4P): P* baja de 20 a 15 y Q* sube de 60 a 70.</figcaption>
+      </figure>
+    </div>
+    <h3>Cambios simultáneos (las dos curvas se mueven)</h3>
+    <p>Cuando se mueven ambas, una de las dos variables queda <b>indeterminada</b> (depende de cuál curva se mueve más):</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Demanda</th><th>Oferta</th><th>Precio</th><th>Cantidad</th></tr></thead>
+      <tbody>
+        <tr><td>Aumenta</td><td>Aumenta</td><td>? (indeterminado)</td><td>↑ sube</td></tr>
+        <tr><td>Disminuye</td><td>Disminuye</td><td>? (indeterminado)</td><td>↓ baja</td></tr>
+        <tr><td>Aumenta</td><td>Disminuye</td><td>↑ sube</td><td>? (indeterminado)</td></tr>
+        <tr><td>Disminuye</td><td>Aumenta</td><td>↓ baja</td><td>? (indeterminado)</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="card" id="intervencion">
+    <h2>4. Intervención del Estado en los mercados</h2>
+    <h3>4.1 Precio máximo (precio tope o control de precios)</h3>
+    <p>El Estado fija un precio <b>por debajo</b> del equilibrio para proteger al consumidor. Solo tiene efecto si P<sub>máx</sub> &lt; P*. Consecuencias: <b>escasez</b> (Q<sub>d</sub> &gt; Q<sub>s</sub>), colas, racionamiento, <b>mercado negro</b> (reventa, "bachaqueo"), caída de la calidad y desincentivo a producir.</p>
+    <h3>4.2 Precio mínimo (precio sostén)</h3>
+    <p>El Estado fija un precio <b>por encima</b> del equilibrio para proteger al productor o al trabajador (el <b>salario mínimo</b> es un precio mínimo del trabajo). Solo tiene efecto si P<sub>mín</sub> &gt; P*. Consecuencia: <b>excedente</b> (Q<sub>s</sub> &gt; Q<sub>d</sub>): sobrantes que el Estado debe comprar o almacenar, o desempleo en el caso del salario.</p>
+    <div class="figs">
+      <figure class="fig">
+        <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="Precio máximo de 15 por debajo del equilibrio: se ofrecen 40 y se demandan 70, escasez de 30">
+          <path class="eje" d="M40 20 V210 H300"/><text x="8" y="26">P</text><text x="290" y="228">Q</text>
+          <path class="d" d="M40 30 L280 210"/><path class="s" d="M40 192 L280 102"/>
+          <path class="k" d="M40 156 H290"/><text x="244" y="150">Pmáx = 15</text>
+          <path class="g" d="M136 156 V210 M208 156 V210 M40 138 H184"/>
+          <circle class="pto" cx="184" cy="138" r="3.5"/>
+          <text x="130" y="224">40</text><text x="202" y="224">70</text><text x="14" y="142">20</text>
+          <text class="m" x="140" y="172">escasez = 30</text>
+          <text class="ca" x="262" y="208">D</text><text class="cb" x="284" y="98">S</text>
+        </svg>
+        <figcaption>Precio máximo: escasez de 70 − 40 = 30 unidades.</figcaption>
+      </figure>
+      <figure class="fig">
+        <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="Precio mínimo de 25 por encima del equilibrio: se demandan 50 y se ofrecen 80, excedente de 30">
+          <path class="eje" d="M40 20 V210 H300"/><text x="8" y="26">P</text><text x="290" y="228">Q</text>
+          <path class="d" d="M40 30 L280 210"/><path class="s" d="M40 192 L280 102"/>
+          <path class="k" d="M40 120 H290"/><text x="46" y="114">Pmín = 25</text>
+          <path class="g" d="M160 120 V210 M232 120 V210 M40 138 H184"/>
+          <circle class="pto" cx="184" cy="138" r="3.5"/>
+          <text x="154" y="224">50</text><text x="226" y="224">80</text><text x="14" y="142">20</text>
+          <text class="m" x="168" y="108">excedente = 30</text>
+          <text class="ca" x="262" y="208">D</text><text class="cb" x="284" y="98">S</text>
+        </svg>
+        <figcaption>Precio mínimo: excedente de 80 − 50 = 30 unidades.</figcaption>
+      </figure>
+    </div>
+    <h3>4.3 Impuestos y subsidios</h3>
+    <ul>
+      <li><b>Impuesto por unidad (t) al vendedor:</b> la oferta se desplaza hacia arriba en t (disminuye). El precio que paga el comprador sube, el que recibe el vendedor baja y la cantidad cae. En la fórmula: se reemplaza P por (P − t) en la oferta.</li>
+      <li><b>Incidencia:</b> quién "paga" realmente el impuesto no depende de a quién se le cobra, sino de las <b>elasticidades</b>: lo paga más el lado <b>más inelástico</b>. Si la demanda es inelástica (gasolina, cigarrillos), el consumidor carga con casi todo.</li>
+      <li><b>Pérdida irrecuperable de eficiencia</b> (peso muerto): transacciones que dejan de hacerse por el impuesto. Área = ½ · t · (Q* − Q<sub>t</sub>).</li>
+      <li><b>Subsidio por unidad (s) al productor:</b> efecto contrario: la oferta aumenta, el precio al consumidor baja y la cantidad sube. Se reemplaza P por (P + s) en la oferta. Tiene un costo fiscal = s · Q.</li>
+    </ul>
+    <h3>4.4 El caso venezolano</h3>
+    <ul>
+      <li><b>Control de precios</b> desde 2003 (con el control de cambios), la <b>Ley de Costos y Precios Justos</b> (2011) y la <b>Ley Orgánica de Precios Justos</b> (2014), con la SUNDDE como ente de control. Es un caso de libro de <b>precio máximo</b>: escasez, colas, bachaqueo (mercado negro) y caída de la producción nacional, sobre todo entre 2013 y 2018.</li>
+      <li><b>Gasolina subsidiada:</b> durante décadas, precio casi cero → demanda muy alta, contrabando de extracción hacia Colombia y pérdidas para PDVSA.</li>
+      <li><b>Salario mínimo</b> como precio mínimo del trabajo, y el crecimiento del <b>mercado informal</b>.</li>
+      <li>Desde 2019, con la flexibilización de los controles y la dolarización de hecho, volvieron los productos a los anaqueles, pero a precios de mercado.</li>
+    </ul>
+    <p class="frase">Para el debate: el control de precios busca proteger al consumidor, pero si el precio queda por debajo del costo, el productor deja de producir y el consumidor termina sin el producto. La alternativa que suele proponerse es <b>subsidiar directamente a la persona</b> (transferencias) en vez de fijar el precio del producto.</p>
+  </section>
+
+  <section class="card" id="estructuras">
+    <h2>5. Estructuras (tipos) de mercado</h2>
+    <p>Los mercados se clasifican según el <b>número de vendedores y compradores</b>, el <b>tipo de producto</b> (homogéneo o diferenciado), las <b>barreras de entrada</b> y el <b>poder sobre el precio</b>.</p>
+
+    <h3>5.1 Competencia perfecta</h3>
+    <ul>
+      <li><b>Muchos</b> compradores y vendedores, ninguno puede influir en el precio: son <b>precio-aceptantes</b>.</li>
+      <li>Producto <b>homogéneo</b> (idéntico): da igual a quién se le compra.</li>
+      <li><b>Libre entrada y salida</b> del mercado.</li>
+      <li><b>Información perfecta</b> y <b>movilidad</b> de los factores.</li>
+      <li>La empresa enfrenta una demanda <b>horizontal</b> al precio de mercado: P = IMe = IMg.</li>
+      <li>Maximiza beneficio donde <b>P = CMg</b>. A largo plazo el beneficio extraordinario es <b>cero</b> (si hay ganancias entran empresas; si hay pérdidas salen): P = CMe mínimo.</li>
+      <li>Es un modelo ideal; lo más parecido: mercados agrícolas, la bolsa de valores, el mercado de divisas.</li>
+    </ul>
+
+    <h3>5.2 Monopolio</h3>
+    <ul>
+      <li><b>Un solo vendedor</b>, producto <b>sin sustitutos cercanos</b>, <b>barreras de entrada</b> muy altas.</li>
+      <li>Es <b>precio-fijador</b>: su demanda es la del mercado (pendiente negativa), por lo que para vender más debe bajar el precio: <b>IMg &lt; P</b>.</li>
+      <li>Maximiza beneficio donde <b>IMg = CMg</b> y cobra el precio que indica la demanda para esa cantidad. Resultado: <b>menos cantidad y precio más alto</b> que en competencia, y una pérdida de eficiencia.</li>
+      <li><b>Causas (barreras):</b> control de un recurso esencial, patentes y derechos de autor, concesión o licencia del Estado (monopolio legal), economías de escala (<b>monopolio natural</b>: agua, electricidad, metro), grandes inversiones iniciales.</li>
+      <li>Ejemplos venezolanos: PDVSA (hidrocarburos), CORPOELEC (electricidad), Hidrocapital (agua).</li>
+      <li><b>Discriminación de precios:</b> cobrar precios distintos por el mismo bien según el cliente (tarifas de estudiantes, tercera edad, horario).</li>
+    </ul>
+    <figure class="fig">
+      <svg class="graf" viewBox="0 0 320 240" role="img" aria-label="Monopolio: produce donde el ingreso marginal es igual al costo marginal, 20 unidades a precio 60, en vez de 40 unidades a precio 20 en competencia">
+        <path class="zg" d="M120 102 L200 174 L120 174 Z"/>
+        <path class="eje" d="M40 20 V210 H300"/><text x="8" y="26">P</text><text x="290" y="228">Q</text>
+        <path class="d" d="M40 30 L240 210"/><path class="d2" d="M40 30 L140 210"/>
+        <path class="s" d="M40 174 H290"/>
+        <path class="g" d="M40 102 H120 V210 M200 174 V210"/>
+        <circle class="pto" cx="120" cy="102" r="4"/><circle class="pto" cx="120" cy="174" r="3.5"/><circle class="pto" cx="200" cy="174" r="3.5"/>
+        <text x="126" y="98">Monopolio</text><text x="206" y="168">Competencia</text>
+        <text x="14" y="34">100</text><text x="14" y="106">60</text><text x="14" y="178">20</text><text x="114" y="224">20</text><text x="194" y="224">40</text>
+        <text class="ca" x="226" y="196">D</text><text class="ca" x="146" y="200">IMg</text><text class="cb" x="266" y="168">CMg</text>
+        <text class="m" x="140" y="160">pérdida</text>
+      </svg>
+      <figcaption>Demanda P = 100 − 2Q, IMg = 100 − 4Q, CMg = 20. El monopolio produce 20 a Bs. 60; la competencia, 40 a Bs. 20.</figcaption>
+    </figure>
+
+    <h3>5.3 Oligopolio</h3>
+    <ul>
+      <li><b>Pocos vendedores</b> grandes que controlan el mercado; producto homogéneo (cemento, acero) o diferenciado (carros, telefonía).</li>
+      <li><b>Interdependencia:</b> cada empresa decide mirando lo que harán las otras (teoría de juegos).</li>
+      <li>Tendencia a la <b>colusión</b> o <b>cártel</b> (acuerdo para fijar precios o repartirse el mercado). Ejemplo mundial: la <b>OPEP</b>, fundada en 1960 con Venezuela como país promotor (Juan Pablo Pérez Alfonzo).</li>
+      <li>Altas barreras de entrada; competencia por publicidad más que por precio; precios rígidos.</li>
+      <li>Ejemplos en Venezuela: telefonía móvil (Movilnet, Movistar, Digitel), cerveza, banca.</li>
+      <li><b>Duopolio:</b> caso particular con dos vendedores.</li>
+    </ul>
+
+    <h3>5.4 Competencia monopolística</h3>
+    <ul>
+      <li><b>Muchos vendedores</b> con productos <b>diferenciados</b> (marca, calidad, ubicación, atención).</li>
+      <li>Cada uno tiene un pequeño poder sobre el precio gracias a la diferenciación; fuerte uso de la <b>publicidad</b>.</li>
+      <li>Libre entrada y salida: a largo plazo el beneficio tiende a cero.</li>
+      <li>Ejemplos: restaurantes, panaderías, peluquerías, ropa, farmacias.</li>
+    </ul>
+
+    <h3>5.5 Del lado de los compradores</h3>
+    <ul>
+      <li><b>Monopsonio:</b> un solo comprador (el Estado como único comprador de armamento; una empresa que es el único empleador de un pueblo).</li>
+      <li><b>Oligopsonio:</b> pocos compradores (pocas industrias que compran la leche o el café a muchos productores).</li>
+      <li><b>Monopolio bilateral:</b> un solo vendedor frente a un solo comprador.</li>
+    </ul>
+
+    <h3>Cuadro comparativo</h3>
+    <div class="scroll"><table>
+      <thead><tr><th>Rasgo</th><th>Competencia perfecta</th><th>Competencia monopolística</th><th>Oligopolio</th><th>Monopolio</th></tr></thead>
+      <tbody>
+        <tr><td>N.º de vendedores</td><td>Muchísimos</td><td>Muchos</td><td>Pocos</td><td>Uno</td></tr>
+        <tr><td>Producto</td><td>Homogéneo</td><td>Diferenciado</td><td>Homogéneo o diferenciado</td><td>Único, sin sustitutos</td></tr>
+        <tr><td>Barreras de entrada</td><td>Ninguna</td><td>Bajas</td><td>Altas</td><td>Muy altas (bloqueada)</td></tr>
+        <tr><td>Control sobre el precio</td><td>Ninguno (precio-aceptante)</td><td>Poco</td><td>Considerable (interdependiente)</td><td>Total (precio-fijador)</td></tr>
+        <tr><td>Curva de demanda de la empresa</td><td>Horizontal (P = IMg)</td><td>Pendiente negativa, muy elástica</td><td>Pendiente negativa (quebrada)</td><td>La del mercado</td></tr>
+        <tr><td>Publicidad</td><td>No hace falta</td><td>Mucha</td><td>Mucha</td><td>Poca o institucional</td></tr>
+        <tr><td>Beneficio a largo plazo</td><td>Normal (cero extraordinario)</td><td>Normal</td><td>Extraordinario posible</td><td>Extraordinario</td></tr>
+        <tr><td>Ejemplo</td><td>Productores de maíz, divisas</td><td>Restaurantes, panaderías</td><td>Telefonía, cemento, OPEP</td><td>Electricidad, agua, PDVSA</td></tr>
+      </tbody></table></div>
+    <h3>Regulación de la competencia</h3>
+    <p>Para evitar abusos de monopolios y cárteles, los países tienen leyes de defensa de la competencia (<b>antimonopolio</b>). En Venezuela: la <b>Ley Antimonopolio</b> (2014), que sustituyó a la Ley para Promover y Proteger el Ejercicio de la Libre Competencia (1992, Pro-Competencia), y la Constitución de 1999 (art. 113), que prohíbe los monopolios.</p>
+  </section>
+
+  <!-- ===================== FÓRMULAS ===================== -->
+  <section class="card" id="formulas">
+    <h2>Hoja de fórmulas (para tener a mano en el taller)</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Concepto</th><th>Fórmula</th><th>Interpretación</th></tr></thead>
+      <tbody>
+        <tr><td>Demanda lineal</td><td>Qd = a − bP</td><td>Pendiente negativa; P máx = a/b</td></tr>
+        <tr><td>Oferta lineal</td><td>Qs = c + dP</td><td>Pendiente positiva; P mín = −c/d</td></tr>
+        <tr><td>Equilibrio</td><td>Qd = Qs → P* = (a − c)/(b + d)</td><td>Sustituir P* en cualquiera para Q*</td></tr>
+        <tr><td>Escasez / excedente</td><td>Qd − Qs (si &gt; 0 escasez; si &lt; 0 excedente)</td><td>Fuera del equilibrio</td></tr>
+        <tr><td>Elasticidad precio (arco)</td><td>[ΔQ / Q<sub>m</sub>] ÷ [ΔP / P<sub>m</sub>]</td><td>|E| &gt; 1 elástica; &lt; 1 inelástica</td></tr>
+        <tr><td>Elasticidad en un punto</td><td>E = −b · P / Q</td><td>Demanda lineal</td></tr>
+        <tr><td>Elasticidad ingreso</td><td>%ΔQ ÷ %ΔY</td><td>&gt; 1 lujo; 0–1 necesario; &lt; 0 inferior</td></tr>
+        <tr><td>Elasticidad cruzada</td><td>%ΔQ<sub>x</sub> ÷ %ΔP<sub>y</sub></td><td>&gt; 0 sustitutos; &lt; 0 complementarios</td></tr>
+        <tr><td>Elasticidad de la oferta</td><td>%ΔQs ÷ %ΔP ; en un punto d · P / Q</td><td>&gt; 1 elástica</td></tr>
+        <tr><td>Ingreso total</td><td>IT = P · Q</td><td>Máximo donde |E| = 1</td></tr>
+        <tr><td>Ingreso medio / marginal</td><td>IMe = IT/Q = P ; IMg = ΔIT/ΔQ</td><td>Si P = a' − b'Q → IMg = a' − 2b'Q</td></tr>
+        <tr><td>Costos</td><td>CT = CF + CV ; CMe = CT/Q ; CMg = ΔCT/ΔQ</td><td>Oferta de la empresa = CMg</td></tr>
+        <tr><td>Beneficio</td><td>π = IT − CT = (P − CMe) · Q</td><td>Máximo donde IMg = CMg</td></tr>
+        <tr><td>Excedente del consumidor</td><td>½ · Q* · (P máx − P*)</td><td>Área bajo D y sobre P*</td></tr>
+        <tr><td>Excedente del productor</td><td>½ · Q* · (P* − P mín)</td><td>Área sobre S y bajo P*</td></tr>
+        <tr><td>Impuesto t al vendedor</td><td>Qs = c + d(P − t)</td><td>Recaudación = t · Q<sub>t</sub></td></tr>
+        <tr><td>Subsidio s al productor</td><td>Qs = c + d(P + s)</td><td>Costo fiscal = s · Q<sub>s</sub></td></tr>
+        <tr><td>Pérdida de eficiencia</td><td>½ · (cuña de precios) · (ΔQ)</td><td>Triángulo de peso muerto</td></tr>
+      </tbody></table></div>
+    <p class="nemo">Variación porcentual: %Δ = (valor final − valor inicial) / valor inicial × 100. En el método del punto medio se divide entre el promedio de los dos valores.</p>
+  </section>
+
+  <!-- ===================== EJERCICIOS RESUELTOS ===================== -->
+  <section class="card ejer" id="resueltos">
+    <h2>Ejercicios resueltos</h2>
+
+    <h3>Ejercicio 1 · Equilibrio, excedentes y controles de precio</h3>
+    <p>En el mercado del queso: <b>Qd = 100 − 2P</b> y <b>Qs = −20 + 4P</b>. a) Hallar el equilibrio. b) Calcular el excedente del consumidor y del productor. c) ¿Qué pasa si el Estado fija un precio máximo de Bs. 15? d) ¿Y un precio mínimo de Bs. 25?</p>
+    <div class="sol">
+      <ol type="a">
+        <li>100 − 2P = −20 + 4P → 120 = 6P → <span class="res">P* = 20</span>; Q = 100 − 40 = <span class="res">Q* = 60</span>.</li>
+        <li>P máx (Qd = 0): 100 − 2P = 0 → P = 50. EC = ½ · 60 · (50 − 20) = <span class="res">900</span>.<br>P mín (Qs = 0): −20 + 4P = 0 → P = 5. EP = ½ · 60 · (20 − 5) = <span class="res">450</span>.</li>
+        <li>P = 15: Qd = 100 − 30 = 70; Qs = −20 + 60 = 40. <span class="res">Escasez de 30 unidades</span>. Solo se venden 40 (lo que ofrecen los productores); aparecen colas y mercado negro.</li>
+        <li>P = 25: Qd = 100 − 50 = 50; Qs = −20 + 100 = 80. <span class="res">Excedente de 30 unidades</span>. Solo se venden 50; sobran 30.</li>
+      </ol>
+    </div>
+
+    <h3>Ejercicio 2 · Desplazamiento de la demanda</h3>
+    <p>Con la oferta anterior, el ingreso de los consumidores sube y la demanda pasa a <b>Qd = 130 − 2P</b>. Hallar el nuevo equilibrio e interpretar.</p>
+    <div class="sol">
+      <p>130 − 2P = −20 + 4P → 150 = 6P → <span class="res">P = 25</span>; Q = 130 − 50 = <span class="res">80</span>.<br>
+      El precio sube de 20 a 25 y la cantidad de 60 a 80: un aumento de la demanda sube <b>ambos</b>. El queso es un bien <b>normal</b> (al subir el ingreso, aumenta su demanda). En la curva de oferta hubo un <b>movimiento</b> (de J a K), no un desplazamiento.</p>
+    </div>
+
+    <h3>Ejercicio 3 · Elasticidad precio (arco) e ingreso total</h3>
+    <p>Cuando el precio de un refresco sube de Bs. 10 a Bs. 12, la cantidad demandada baja de 100 a 80 unidades. Calcular la elasticidad con el método del punto medio, clasificarla y decir qué pasa con el ingreso total.</p>
+    <div class="sol">
+      <ul>
+        <li>%ΔQ = (80 − 100) / ((80 + 100)/2) = −20 / 90 = −0,2222</li>
+        <li>%ΔP = (12 − 10) / ((12 + 10)/2) = 2 / 11 = 0,1818</li>
+        <li>E<sub>p</sub> = −0,2222 / 0,1818 = <span class="res">−1,22</span> → |E| = 1,22 &gt; 1: <span class="res">demanda elástica</span>.</li>
+        <li>IT antes = 10 · 100 = 1.000; IT después = 12 · 80 = 960. El ingreso total <b>baja</b>, como se espera con demanda elástica cuando sube el precio. Al vendedor no le convenía subir el precio (el refresco tiene muchos sustitutos).</li>
+      </ul>
+      <p class="muted">Con el método simple: (−20/100) / (2/10) = −0,2 / 0,2 = −1 (unitaria). Por eso es mejor el punto medio: da el mismo resultado subiendo o bajando el precio.</p>
+    </div>
+
+    <h3>Ejercicio 4 · Elasticidad en un punto y precio que maximiza el ingreso</h3>
+    <p>Con <b>Qd = 100 − 2P</b>: a) calcular la elasticidad en P = 20 y en P = 25; b) ¿qué precio maximiza el ingreso total?</p>
+    <div class="sol">
+      <ol type="a">
+        <li>E = −b · P / Q. En P = 20 (Q = 60): E = −2 · 20 / 60 = <span class="res">−0,67 (inelástica)</span>. En P = 25 (Q = 50): E = −2 · 25 / 50 = <span class="res">−1 (unitaria)</span>.</li>
+        <li>El IT es máximo donde |E| = 1: <span class="res">P = 25, Q = 50, IT = 1.250</span>. Comprobación: en P = 20, IT = 1.200; en P = 30 (Q = 40), IT = 1.200. Ambos menores.</li>
+      </ol>
+    </div>
+
+    <h3>Ejercicio 5 · Elasticidad ingreso y cruzada</h3>
+    <p>a) El ingreso de una familia sube de Bs. 1.000 a Bs. 1.200 y su consumo de pollo pasa de 50 a 55 kg al mes. b) El precio del café sube de Bs. 20 a Bs. 24 y la demanda de té pasa de 40 a 46 cajas. Calcular e interpretar (método del punto medio).</p>
+    <div class="sol">
+      <ol type="a">
+        <li>%ΔQ = 5 / 52,5 = 0,0952; %ΔY = 200 / 1.100 = 0,1818. E<sub>Y</sub> = 0,0952 / 0,1818 = <span class="res">0,52</span> → 0 &lt; E<sub>Y</sub> &lt; 1: el pollo es un <b>bien normal necesario</b>.</li>
+        <li>%ΔQ<sub>té</sub> = 6 / 43 = 0,1395; %ΔP<sub>café</sub> = 4 / 22 = 0,1818. E<sub>xy</sub> = 0,1395 / 0,1818 = <span class="res">0,77</span> → positiva: café y té son <b>sustitutos</b>.</li>
+      </ol>
+    </div>
+
+    <h3>Ejercicio 6 · Tabla de costos y decisión de producir</h3>
+    <p>Una pequeña empresa tiene un costo fijo de Bs. 100 y estos costos variables. Completar la tabla y decidir cuánto producir si el precio de mercado (competencia perfecta) es Bs. 50.</p>
+    <div class="sol">
+      <div class="scroll"><table class="t">
+        <thead><tr><th>Q</th><th>CF</th><th>CV</th><th>CT</th><th>CMg</th><th>CFMe</th><th>CVMe</th><th>CMe</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>100</td><td>0</td><td>100</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+          <tr><td>1</td><td>100</td><td>40</td><td>140</td><td>40</td><td>100</td><td>40</td><td>140</td></tr>
+          <tr><td>2</td><td>100</td><td>70</td><td>170</td><td>30</td><td>50</td><td>35</td><td>85</td></tr>
+          <tr><td>3</td><td>100</td><td>90</td><td>190</td><td>20</td><td>33,3</td><td>30</td><td>63,3</td></tr>
+          <tr><td>4</td><td>100</td><td>120</td><td>220</td><td>30</td><td>25</td><td>30</td><td>55</td></tr>
+          <tr><td>5</td><td>100</td><td>170</td><td>270</td><td>50</td><td>20</td><td>34</td><td>54</td></tr>
+        </tbody></table></div>
+      <ul>
+        <li>El CMg primero baja (de 40 a 20) y luego sube (30, 50): <b>rendimientos decrecientes</b>.</li>
+        <li>Con P = 50 la empresa produce hasta donde <b>P = CMg</b>: <span class="res">Q = 5</span> (el CMg de la 5.ª unidad es 50).</li>
+        <li>IT = 50 · 5 = 250; CT = 270 → <b>pérdida de 20</b>. ¿Cierra? No: el precio (50) es mayor que el CVMe (34), así que cubre los costos variables y 80 de los 100 de costo fijo. Si cerrara perdería 100 (todo el CF). <span class="res">Conviene seguir produciendo a corto plazo</span>.</li>
+        <li>Punto de cierre: P = CVMe mínimo = 30. Punto de nivelación (π = 0): P = CMe mínimo ≈ 54.</li>
+      </ul>
+    </div>
+
+    <h3>Ejercicio 7 · Demanda de mercado</h3>
+    <p>En un mercado hay dos consumidores: <b>q<sub>A</sub> = 20 − P</b> y <b>q<sub>B</sub> = 30 − 2P</b>. Hallar la demanda de mercado y la cantidad total a P = 10 y a P = 18.</p>
+    <div class="sol">
+      <ul>
+        <li>B deja de comprar en P = 15 (30 − 2P = 0); A, en P = 20.</li>
+        <li>Para P ≤ 15: Q = (20 − P) + (30 − 2P) = <span class="res">Q = 50 − 3P</span>. Para 15 &lt; P ≤ 20: solo compra A, Q = 20 − P.</li>
+        <li>P = 10: Q = 50 − 30 = <span class="res">20</span> (A compra 10 y B, 10). P = 18: Q = 20 − 18 = <span class="res">2</span> (solo A).</li>
+      </ul>
+    </div>
+
+    <h3>Ejercicio 8 · Impuesto por unidad</h3>
+    <p>Con Qd = 100 − 2P y Qs = −20 + 4P, el Estado cobra un impuesto de <b>Bs. 3 por unidad</b> a los vendedores. Hallar el nuevo equilibrio, quién paga el impuesto, la recaudación y la pérdida de eficiencia.</p>
+    <div class="sol">
+      <ul>
+        <li>Nueva oferta: Qs = −20 + 4(P − 3) = −32 + 4P.</li>
+        <li>100 − 2P = −32 + 4P → 132 = 6P → <span class="res">P<sub>consumidor</sub> = 22</span>; Q = 100 − 44 = <span class="res">56</span>. El vendedor recibe 22 − 3 = <span class="res">19</span>.</li>
+        <li>Incidencia: el consumidor paga 2 más (22 vs 20) y el vendedor recibe 1 menos (19 vs 20). El consumidor soporta 2/3 del impuesto porque la demanda (pendiente 2) es <b>más inelástica</b> que la oferta (pendiente 4).</li>
+        <li>Recaudación = 3 · 56 = <span class="res">168</span>. Pérdida de eficiencia = ½ · 3 · (60 − 56) = <span class="res">6</span>.</li>
+      </ul>
+    </div>
+
+    <h3>Ejercicio 9 · Monopolio frente a competencia</h3>
+    <p>Un monopolista enfrenta la demanda <b>P = 100 − 2Q</b> y tiene un costo marginal constante <b>CMg = 20</b> (sin costo fijo). Hallar la cantidad, el precio y el beneficio del monopolio, y compararlo con la competencia perfecta.</p>
+    <div class="sol">
+      <ul>
+        <li>IT = P · Q = 100Q − 2Q² → <b>IMg = 100 − 4Q</b> (misma ordenada, doble pendiente).</li>
+        <li>IMg = CMg → 100 − 4Q = 20 → <span class="res">Q = 20</span>; P = 100 − 40 = <span class="res">60</span>.</li>
+        <li>Beneficio = (P − CMe) · Q = (60 − 20) · 20 = <span class="res">800</span>.</li>
+        <li>Competencia perfecta: P = CMg = 20 → 20 = 100 − 2Q → Q = 40.</li>
+        <li>El monopolio produce <b>la mitad</b> y cobra <b>el triple</b>. Pérdida de eficiencia = ½ · (60 − 20) · (40 − 20) = <span class="res">400</span> (el triángulo gris del gráfico).</li>
+      </ul>
+    </div>
+
+    <h3>Ejercicio 10 · Análisis cualitativo (sin números)</h3>
+    <p>Indicar qué curva se mueve, hacia dónde, y qué pasa con P* y Q* en el mercado de la <b>harina de maíz</b>:</p>
+    <div class="sol">
+      <div class="scroll"><table>
+        <thead><tr><th>Hecho</th><th>Curva</th><th>P*</th><th>Q*</th></tr></thead>
+        <tbody>
+          <tr><td>a) Sube el precio del maíz (insumo)</td><td>Oferta ←</td><td>↑</td><td>↓</td></tr>
+          <tr><td>b) Llega diciembre (hallacas)</td><td>Demanda →</td><td>↑</td><td>↑</td></tr>
+          <tr><td>c) Baja el precio del arroz (sustituto)</td><td>Demanda ←</td><td>↓</td><td>↓</td></tr>
+          <tr><td>d) Una nueva máquina reduce costos</td><td>Oferta →</td><td>↓</td><td>↑</td></tr>
+          <tr><td>e) Sube el precio del queso (complementario)</td><td>Demanda ←</td><td>↓</td><td>↓</td></tr>
+          <tr><td>f) Sube la propia harina de maíz</td><td>Ninguna se desplaza: movimiento a lo largo de ambas</td><td>—</td><td>—</td></tr>
+          <tr><td>g) Diciembre + sube el maíz al mismo tiempo</td><td>Demanda → y oferta ←</td><td>↑</td><td>? (indeterminada)</td></tr>
+        </tbody></table></div>
+    </div>
+  </section>
+
+  <!-- ===================== EJERCICIOS PROPUESTOS ===================== -->
+  <section class="card ejer" id="propuestos">
+    <h2>Ejercicios propuestos (con respuesta para verificar)</h2>
+    <p>Intenten resolverlos primero; la respuesta está plegada debajo de cada uno.</p>
+
+    <details><summary>1. Qd = 200 − 4P y Qs = −40 + 2P. Hallar el equilibrio y el efecto de un precio máximo de 35.</summary>
+      <div class="sol">200 − 4P = −40 + 2P → 240 = 6P → <b>P* = 40, Q* = 40</b>. Con P = 35: Qd = 60, Qs = 30 → <b>escasez de 30</b>. EC = ½ · 40 · (50 − 40) = 200; EP = ½ · 40 · (40 − 20) = 400.</div></details>
+
+    <details><summary>2. El precio de un pasaje baja de Bs. 50 a Bs. 40 y los pasajeros suben de 200 a 260. Elasticidad (punto medio) y efecto en el ingreso.</summary>
+      <div class="sol">%ΔQ = 60 / 230 = 0,261; %ΔP = −10 / 45 = −0,222. <b>E = −1,17 → elástica</b>. IT pasa de 10.000 a 10.400: <b>sube</b>; bajar el precio le convino a la línea.</div></details>
+
+    <details><summary>3. El ingreso sube de Bs. 500 a Bs. 600 y el consumo de un bien baja de 20 a 18 unidades. ¿Qué tipo de bien es?</summary>
+      <div class="sol">%ΔQ = −2 / 19 = −0,105; %ΔY = 100 / 550 = 0,182. <b>E<sub>Y</sub> = −0,58 → bien inferior</b>.</div></details>
+
+    <details><summary>4. El precio de un bien sube de 8 a 10 y la cantidad ofrecida de 100 a 130. Elasticidad de la oferta.</summary>
+      <div class="sol">%ΔQ = 30 / 115 = 0,261; %ΔP = 2 / 9 = 0,222. <b>E<sub>s</sub> = 1,17 → oferta elástica</b>.</div></details>
+
+    <details><summary>5. Monopolista con demanda P = 120 − 3Q y CMg = 30. Cantidad, precio y beneficio.</summary>
+      <div class="sol">IMg = 120 − 6Q = 30 → <b>Q = 15</b>; P = 120 − 45 = <b>75</b>; beneficio = (75 − 30) · 15 = <b>675</b>. En competencia: 30 = 120 − 3Q → Q = 30.</div></details>
+
+    <details><summary>6. Con Qd = 100 − 2P y Qs = −20 + 4P, el Estado da un subsidio de Bs. 6 por unidad a los productores. Nuevo equilibrio y costo del subsidio.</summary>
+      <div class="sol">Qs = −20 + 4(P + 6) = 4 + 4P. 100 − 2P = 4 + 4P → 96 = 6P → <b>P = 16</b> (lo que paga el consumidor), <b>Q = 68</b>. El productor recibe 16 + 6 = 22. Costo fiscal = 6 · 68 = <b>408</b>.</div></details>
+
+    <details><summary>7. Una empresa tiene CF = 60 y CV = 10Q + Q². Calcular CT, CMe y CMg para Q = 1 a 5, y cuánto produce si P = 18.</summary>
+      <div class="sol">CT: 71, 84, 99, 116, 135. CMe: 71; 42; 33; 29; 27. CMg: 11 (de 0 a 1), 13, 15, 17, 19. Con P = 18 produce hasta donde CMg ≤ P: <b>Q = 4</b>. IT = 72, CT = 116 → pérdida de 44, pero CVMe = (40 + 16)/4 = 14 &lt; 18: <b>sigue produciendo a corto plazo</b> (si cierra pierde 60).</div></details>
+
+    <details><summary>8. Qd = 80 − P y Qs = 2P − 10. Hallar el equilibrio y el nuevo equilibrio si la oferta pasa a Qs = 2P + 20.</summary>
+      <div class="sol">80 − P = 2P − 10 → <b>P* = 30, Q* = 50</b>. Nueva: 80 − P = 2P + 20 → <b>P = 20, Q = 60</b>. Aumentó la oferta: el precio baja y la cantidad sube.</div></details>
+
+    <details><summary>9. Clasificar el mercado: a) panaderías de Los Teques; b) electricidad; c) telefonía móvil; d) productores de papa en Mérida.</summary>
+      <div class="sol">a) <b>Competencia monopolística</b> (muchas, productos diferenciados). b) <b>Monopolio</b> (natural y estatal, CORPOELEC). c) <b>Oligopolio</b> (tres operadoras). d) Cercano a <b>competencia perfecta</b> (muchos productores, producto homogéneo, precio-aceptantes).</div></details>
+
+    <details><summary>10. Mercado del café: hay una sequía y al mismo tiempo un estudio dice que el café es bueno para la salud. ¿Qué pasa con P* y Q*?</summary>
+      <div class="sol">Sequía → oferta ←; estudio → demanda →. El <b>precio sube</b> seguro; la <b>cantidad es indeterminada</b> (depende de cuál desplazamiento es mayor).</div></details>
+
+    <details><summary>11. Explicar por qué el control de precios en Venezuela generó "bachaqueo".</summary>
+      <div class="sol">El precio máximo quedó por debajo del de equilibrio → Qd &gt; Qs (escasez). Quien conseguía el producto al precio regulado podía revenderlo más caro a quienes no lo conseguían: surge un <b>mercado negro</b> con un precio incluso mayor que el de equilibrio, porque incluye el riesgo y el costo de las colas.</div></details>
+
+    <details><summary>12. Si la demanda de un bien es perfectamente inelástica y se cobra un impuesto, ¿quién lo paga?</summary>
+      <div class="sol">Lo paga <b>todo el consumidor</b>: como la cantidad no cambia con el precio, el precio sube exactamente en el monto del impuesto y no hay pérdida de eficiencia (la cantidad no cae).</div></details>
+  </section>
+
+  <!-- ===================== PREGUNTAS ===================== -->
+  <section class="card" id="preguntas">
+    <h2>Preguntas de repaso (teoría)</h2>
+    <details><summary>¿Qué diferencia hay entre "demanda" y "cantidad demandada"?</summary><p>La demanda es toda la curva (relación entre precios y cantidades); la cantidad demandada es un punto, lo que se compra a un precio concreto. Un cambio en el precio del bien cambia la cantidad demandada; un cambio en otro determinante cambia la demanda.</p></details>
+    <details><summary>¿Por qué la curva de demanda tiene pendiente negativa?</summary><p>Por el efecto sustitución, el efecto ingreso y la utilidad marginal decreciente.</p></details>
+    <details><summary>¿Por qué la curva de oferta tiene pendiente positiva?</summary><p>Porque un precio mayor hace rentable producir más y cubre los costos marginales crecientes (rendimientos decrecientes), y atrae nuevos productores.</p></details>
+    <details><summary>¿Qué es un bien inferior? Dé un ejemplo.</summary><p>Aquel cuya demanda baja cuando sube el ingreso (E<sub>Y</sub> &lt; 0): marcas genéricas, transporte público frente al carro propio, mortadela frente a jamón.</p></details>
+    <details><summary>¿Qué es el equilibrio de mercado y cómo se alcanza?</summary><p>Es el punto donde Qd = Qs. Si el precio está por encima hay excedente y el precio baja; si está por debajo hay escasez y el precio sube, hasta llegar al equilibrio.</p></details>
+    <details><summary>¿Qué efectos tiene un precio máximo por debajo del equilibrio?</summary><p>Escasez, colas, racionamiento, mercado negro, baja calidad y menor producción.</p></details>
+    <details><summary>¿Por qué el Estado grava más los cigarrillos y los licores?</summary><p>Porque su demanda es inelástica: aunque suba el precio, la cantidad cae poco y la recaudación es alta (además desincentiva un consumo dañino).</p></details>
+    <details><summary>¿Cuál es la regla de maximización del beneficio?</summary><p>Producir donde el ingreso marginal es igual al costo marginal (IMg = CMg). En competencia perfecta, IMg = P, así que P = CMg.</p></details>
+    <details><summary>¿Por qué el monopolio es ineficiente?</summary><p>Porque produce menos y cobra más que en competencia (IMg &lt; P), dejando sin atender a consumidores dispuestos a pagar más que el costo marginal: genera una pérdida irrecuperable de eficiencia.</p></details>
+    <details><summary>¿Qué diferencia hay entre oligopolio y competencia monopolística?</summary><p>En el oligopolio hay pocas empresas grandes e interdependientes con altas barreras de entrada; en la competencia monopolística hay muchas empresas pequeñas con productos diferenciados y libre entrada.</p></details>
+    <details><summary>¿Qué es un cártel? Dé un ejemplo.</summary><p>Un acuerdo entre empresas (o países) de un oligopolio para fijar precios o cuotas de producción y actuar como un monopolio. Ejemplo: la OPEP.</p></details>
+    <details><summary>¿De qué depende quién paga realmente un impuesto?</summary><p>De las elasticidades: lo soporta más el lado del mercado más inelástico.</p></details>
+  </section>
+
+  <!-- ===================== GLOSARIO ===================== -->
+  <section class="card" id="glosario">
+    <h2>Glosario</h2>
+    <dl class="glos">
+      <dt>Ceteris paribus</dt><dd>"Lo demás constante": se analiza un cambio a la vez.</dd>
+      <dt>Demanda</dt><dd>Cantidades que los compradores desean y pueden comprar a cada precio.</dd>
+      <dt>Oferta</dt><dd>Cantidades que los vendedores desean y pueden vender a cada precio.</dd>
+      <dt>Bien normal</dt><dd>Su demanda sube cuando sube el ingreso.</dd>
+      <dt>Bien inferior</dt><dd>Su demanda baja cuando sube el ingreso.</dd>
+      <dt>Bienes sustitutos</dt><dd>Se usan uno en lugar del otro (café y té).</dd>
+      <dt>Bienes complementarios</dt><dd>Se usan juntos (carro y gasolina).</dd>
+      <dt>Bien Giffen</dt><dd>Bien inferior cuya demanda sube al subir su precio.</dd>
+      <dt>Bien de Veblen</dt><dd>Bien de lujo que se compra más por ser caro.</dd>
+      <dt>Elasticidad</dt><dd>Sensibilidad porcentual de la cantidad ante el cambio de otra variable.</dd>
+      <dt>Utilidad marginal</dt><dd>Satisfacción adicional de la última unidad consumida.</dd>
+      <dt>Costo marginal</dt><dd>Costo adicional de producir una unidad más.</dd>
+      <dt>Rendimientos decrecientes</dt><dd>Cada unidad extra de un factor variable aporta menos producción.</dd>
+      <dt>Equilibrio</dt><dd>Precio y cantidad donde Qd = Qs.</dd>
+      <dt>Escasez (exceso de demanda)</dt><dd>Qd &gt; Qs; ocurre con precios por debajo del equilibrio.</dd>
+      <dt>Excedente (exceso de oferta)</dt><dd>Qs &gt; Qd; ocurre con precios por encima del equilibrio.</dd>
+      <dt>Excedente del consumidor</dt><dd>Lo que el comprador estaba dispuesto a pagar menos lo que paga.</dd>
+      <dt>Excedente del productor</dt><dd>Lo que recibe el vendedor menos el mínimo que aceptaba.</dd>
+      <dt>Precio máximo</dt><dd>Tope legal por debajo del equilibrio; causa escasez.</dd>
+      <dt>Precio mínimo</dt><dd>Piso legal por encima del equilibrio; causa excedente.</dd>
+      <dt>Incidencia del impuesto</dt><dd>Reparto real de la carga de un impuesto entre compradores y vendedores.</dd>
+      <dt>Pérdida irrecuperable de eficiencia</dt><dd>Excedente total que se pierde y nadie recibe (peso muerto).</dd>
+      <dt>Precio-aceptante</dt><dd>Empresa que no puede influir en el precio de mercado.</dd>
+      <dt>Barreras de entrada</dt><dd>Obstáculos que impiden a nuevas empresas entrar al mercado.</dd>
+      <dt>Monopolio natural</dt><dd>Mercado donde una sola empresa produce más barato que varias (economías de escala).</dd>
+      <dt>Cártel</dt><dd>Acuerdo de un oligopolio para fijar precios o cuotas.</dd>
+      <dt>Monopsonio</dt><dd>Mercado con un solo comprador.</dd>
+      <dt>Mercado negro</dt><dd>Intercambio ilegal a precios mayores que los regulados.</dd>
+    </dl>
+  </section>
+
+  <!-- ===================== FUENTES ===================== -->
+  <section class="card" id="fuentes">
+    <h2>Fuentes recomendadas</h2>
+    <p><b>Del contrato de aprendizaje</b> (<a href="https://github.com/krojasalfaro7/UNESR-2026-2/blob/develop/Lapsos/2026-2/Economia%20General/Bibliografia.md" target="_blank" rel="noopener">lista completa ↗</a>):</p>
+    <ul>
+      <li>Samuelson, P. y Nordhaus, W. <i>Economía</i>. McGraw Hill, 1992. (Oferta, demanda, elasticidades, estructuras de mercado.)</li>
+      <li>Case, K. y Fair, R. <i>Fundamentos de Economía</i>. Prentice Hall, 1993. (Equilibrio, controles de precios, excedentes.)</li>
+      <li>Salvatore, D. <i>Microeconomía: teoría y problemas resueltos</i>. McGraw Hill. (Ejercicios de elasticidad, costos y monopolio.)</li>
+      <li>Dornbusch, R. y Fischer, S. <i>Economía</i>. McGraw Hill, 1990.</li>
+      <li>Rossetti, J. P. <i>Introducción a la Economía</i>. 1991.</li>
+      <li>Maza Zavala, D. F. <i>Tratado moderno de Economía</i>. Panapo. (Perspectiva venezolana.)</li>
+      <li>Pernaut, M. <i>Teoría Económica</i>. Ediciones de la UCAB.</li>
+      <li>Leyes: Constitución de 1999 (arts. 112–117), Ley Orgánica de Precios Justos (2014), Ley Antimonopolio (2014).</li>
+    </ul>
+  </section>
+
+  <footer><a href="../">← Volver a Economía General</a> · <a href="#" onclick="window.print();return false;">Imprimir o guardar en PDF</a></footer>
+</main>
+<script src="../../data.js?v=20261203203746"></script>
+<script src="../../../assets/app.js?v=20261203203746"></script>
+<script type="module" src="../../../assets/privado.js?v=20261203203746"></script>
+<script>
+  (function () {
+    const hoy = new Date(), d0 = new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate());
+    const n = Math.round((new Date("2026-12-03T00:00") - d0) / 864e5);
+    document.getElementById("faltan").textContent = n > 1 ? `${n} días` : n === 1 ? "Mañana" : n === 0 ? "¡Hoy!" : "Hecho";
+    // Al imprimir se abren las respuestas.
+    addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => { d.open = true; }));
+  })();
+</script>
+</body>
+</html>

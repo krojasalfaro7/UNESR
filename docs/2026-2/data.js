@@ -73,7 +73,8 @@ const MATERIAS = [
     ],
     apuntes: [{ fecha: "2026-10-01", titulo: "Introducción: concepto de economía, Adam Smith y oferta y demanda", archivo: "Apuntes/2026-10-01%20Introduccion.md" },
       { fecha: "2026-10-08", titulo: "Principios, métodos, problema económico y circuito económico", archivo: "Apuntes/2026-10-08%20Principios%20y%20circuito%20economico.md" }],
-    guias: [{ titulo: "Guía para la exposición: unidades III y IV", ruta: "exposicion/", nota: "II Evaluación · 19/11/2026" }] },
+    guias: [{ titulo: "Guía para la exposición: unidades III y IV", ruta: "exposicion/", nota: "II Evaluación · 19/11/2026" },
+      { titulo: "Resumen teórico y práctico: unidades V, VI y VII (demanda, oferta y mercados)", ruta: "unidades-5-6-7/", nota: "III Evaluación · taller 03/12/2026" }] },
 ];
 
 const DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"];
